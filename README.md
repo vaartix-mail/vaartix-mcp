@@ -1,6 +1,6 @@
 # Vaartix MCP server
 
-[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/vaartix-mail/vaartix-mcp)
+[![npm](https://img.shields.io/npm/v/vaartix-mcp)](https://www.npmjs.com/package/vaartix-mcp) [![CI](https://github.com/vaartix-mail/vaartix-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/vaartix-mail/vaartix-mcp/actions/workflows/ci.yml) [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE) [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/vaartix-mail/vaartix-mcp)
 
 Let Claude, Cursor and other AI tools send and look up transactional email through
 [Vaartix](https://vaartix.com), the email API built in India.
