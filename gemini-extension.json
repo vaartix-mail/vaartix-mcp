@@ -1,0 +1,9 @@
+{
+  "name": "vaartix",
+  "version": "0.3.2",
+  "description": "Send transactional email from India and check delivery, emails and domains in Vaartix.",
+  "mcpServers": {
+    "vaartix": { "type": "http", "url": "https://mcp.vaartix.com" }
+  },
+  "contextFileName": "GEMINI.md"
+}

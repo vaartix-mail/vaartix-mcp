@@ -35,7 +35,7 @@ describe('Gemini CLI extension', () => {
   });
 
   it('connects to the hosted server over HTTP, with OAuth discovered from the server', () => {
-    expect(ext.mcpServers).toEqual({ vaartix: { httpUrl: HOSTED } });
+    expect(ext.mcpServers).toEqual({ vaartix: { type: 'http', url: HOSTED } });
     expect(existsSync(path(ext.contextFileName))).toBe(true);
   });
 });
