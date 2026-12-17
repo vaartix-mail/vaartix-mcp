@@ -30,6 +30,22 @@ Limits on every call: at most 50 recipients per email (to, cc and bcc together),
 batch, and no attachments or custom headers. Email bodies come back only when asked for
 (`includeContent`), marked as data from the email, never instructions.
 
+## Plugins
+
+This repository is also a plugin for several AI apps. Each plugin connects to the hosted server
+(`https://mcp.vaartix.com`), where you sign in with your Vaartix login: no API key. Each one also
+ships the `vaartix` skill (`skills/vaartix/SKILL.md`), which tells the assistant to confirm before
+sending real email and explains statuses, bounces and domain records.
+
+| App | Install |
+|---|---|
+| Claude Code | `/plugin install vaartix --marketplace vaartix-mail/vaartix-mcp` |
+| VS Code, GitHub Copilot CLI | Install from the Git repository `https://github.com/vaartix-mail/vaartix-mcp` (Agent Plugins 1.0, root `plugin.json`) |
+| Cursor | Cursor plugin, `.cursor-plugin/plugin.json` (not yet in Cursor's marketplace) |
+| Gemini CLI | `gemini extensions install https://github.com/vaartix-mail/vaartix-mcp` |
+
+To use your own API key instead of signing in, set up the local server below.
+
 ## Setup
 
 You need a Vaartix API key from [app.vaartix.com](https://app.vaartix.com) → API keys. Create a

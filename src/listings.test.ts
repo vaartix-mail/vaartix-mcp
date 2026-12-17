@@ -105,10 +105,9 @@ describe('Vaartix skill', () => {
     expect(description.length).toBeLessThanOrEqual(1024);
   });
 
-  it('names only test addresses that exist', () => {
-    const addresses = skill.match(/[a-z]+@test\.vaartix\.com/g) ?? [];
-    for (const address of addresses) {
-      expect(['delivered', 'bounced', 'complained']).toContain(address.split('@')[0]);
-    }
+  // Any address at test.vaartix.com can send, but only these three are simulated recipients.
+  it('lists exactly the test recipients that exist', () => {
+    const listed = [...skill.matchAll(/^ {3}- `([a-z]+)@test\.vaartix\.com`/gm)].map((m) => m[1]);
+    expect(listed).toEqual(['delivered', 'bounced', 'complained']);
   });
 });

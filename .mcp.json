@@ -1,5 +1,5 @@
 {
   "mcpServers": {
-    "vaartix": { "url": "https://mcp.vaartix.com" }
+    "vaartix": { "type": "http", "url": "https://mcp.vaartix.com" }
   }
 }

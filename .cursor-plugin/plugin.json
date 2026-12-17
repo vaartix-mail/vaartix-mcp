@@ -10,6 +10,12 @@
   "homepage": "https://vaartix.com/docs/guides/mcp-hosted/",
   "repository": "https://github.com/vaartix-mail/vaartix-mcp",
   "license": "MIT",
-  "keywords": ["email", "transactional-email", "mcp", "india"],
-  "logo": "assets/logo.png"
+  "keywords": [
+    "email",
+    "transactional-email",
+    "mcp",
+    "india"
+  ],
+  "logo": "assets/logo.png",
+  "mcpServers": ".cursor-plugin/mcp.json"
 }

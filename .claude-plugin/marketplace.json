@@ -1,0 +1,14 @@
+{
+  "name": "vaartix",
+  "owner": {
+    "name": "SNAP Technologies",
+    "url": "https://vaartix.com"
+  },
+  "plugins": [
+    {
+      "name": "vaartix",
+      "source": "./",
+      "description": "Send transactional email from India and check delivery, emails and domains in Vaartix."
+    }
+  ]
+}
