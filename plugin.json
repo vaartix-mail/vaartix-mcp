@@ -1,0 +1,15 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "vaartix",
+  "version": "0.3.2",
+  "description": "Send transactional email from India and check delivery, emails and domains in Vaartix.",
+  "author": {
+    "name": "SNAP Technologies",
+    "email": "support@vaartix.com",
+    "url": "https://vaartix.com"
+  },
+  "homepage": "https://vaartix.com/docs/guides/mcp-hosted/",
+  "repository": "https://github.com/vaartix-mail/vaartix-mcp",
+  "license": "MIT",
+  "keywords": ["email", "transactional-email", "india"]
+}

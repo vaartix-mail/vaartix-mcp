@@ -19,7 +19,8 @@ published by hand once:
 ## Every later release
 
 1. Bump `version` in `package.json`, `VERSION` in `src/client.ts`, `server.json` (twice),
-   `.cursor-plugin/plugin.json` and `gemini-extension.json` (the tests check they match), update
+   `.cursor-plugin/plugin.json`, `.claude-plugin/plugin.json`, `plugin.json` and
+   `gemini-extension.json` (the tests check they match), update
    `CHANGELOG.md`, merge to `main` through a pull request.
 2. Create a GitHub release with the tag `v<version>` on `main`. The Publish workflow stages it.
 3. `npm stage list vaartix-mcp`, then `npm stage approve <id>` with your 2FA code.

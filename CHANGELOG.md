@@ -2,9 +2,13 @@
 
 ## Unreleased
 
-- **Cursor plugin and Gemini CLI extension.** `.cursor-plugin/plugin.json` with `mcp.json` (and
-  `.mcp.json` for directories that look for that name), and `gemini-extension.json` with a short
-  `GEMINI.md`. All point at the hosted server, `https://mcp.vaartix.com`, which signs the user in;
+- **Plugins for Claude, VS Code, GitHub Copilot and OpenAI Codex.** `.claude-plugin/plugin.json`
+  (with `.claude-plugin/marketplace.json`, so Claude Code can install it from this repository) and
+  `.mcp.json`; and an Agent Plugins 1.0 manifest, root `plugin.json` with `mcp.json`. Every
+  plugin, Cursor's included, ships the `vaartix` skill. Cursor's server settings move to
+  `.cursor-plugin/mcp.json`, because root `mcp.json` now follows Agent Plugins.
+- **Cursor plugin and Gemini CLI extension.** `.cursor-plugin/plugin.json` and
+  `gemini-extension.json` with a short `GEMINI.md`. All point at the hosted server, `https://mcp.vaartix.com`, which signs the user in;
   no API key. Not in the npm package. No change to the tools.
 
 ## 0.3.2
