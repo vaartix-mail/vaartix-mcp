@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased
+
+- **Cursor plugin and Gemini CLI extension.** `.cursor-plugin/plugin.json` with `mcp.json` (and
+  `.mcp.json` for directories that look for that name), and `gemini-extension.json` with a short
+  `GEMINI.md`. All point at the hosted server, `https://mcp.vaartix.com`, which signs the user in;
+  no API key. Not in the npm package. No change to the tools.
+
 ## 0.3.2
 
 - **Listed in the MCP Registry as `com.vaartix/mcp`.** `package.json` now has `mcpName`, which

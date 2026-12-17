@@ -18,8 +18,9 @@ published by hand once:
 
 ## Every later release
 
-1. Bump `version` in `package.json` and `VERSION` in `src/client.ts`, update `CHANGELOG.md`,
-   merge to `main` through a pull request.
+1. Bump `version` in `package.json`, `VERSION` in `src/client.ts`, `server.json` (twice),
+   `.cursor-plugin/plugin.json` and `gemini-extension.json` (the tests check they match), update
+   `CHANGELOG.md`, merge to `main` through a pull request.
 2. Create a GitHub release with the tag `v<version>` on `main`. The Publish workflow stages it.
 3. `npm stage list vaartix-mcp`, then `npm stage approve <id>` with your 2FA code.
 
@@ -57,3 +58,13 @@ registry is in preview and may change.
    `version` in `server.json` (matching the npm package) and another publish.
 4. **Check:** `curl "https://registry.modelcontextprotocol.io/v0.1/servers?search=com.vaartix/mcp"`.
 
+
+## Cursor and Gemini CLI
+
+- **Gemini CLI extensions gallery:** no submission. The gallery crawls public repositories daily
+  and lists those with `gemini-extension.json` at the root and a tagged release. The repository
+  needs the GitHub topic `gemini-cli-extension`. The first tag after this file was added lists it;
+  see `docs/extensions/releasing.md` in github.com/google-gemini/gemini-cli. Users install it with
+  `gemini extensions install https://github.com/vaartix-mail/vaartix-mcp`.
+- **Cursor:** `.cursor-plugin/plugin.json` and `mcp.json` follow github.com/cursor/plugin-template
+  (single plugin at the repository root). Submit the repository link as that template describes.
