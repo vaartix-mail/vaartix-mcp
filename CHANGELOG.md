@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.4.0
 
 - **`list_emails` filters by tag, domain and date range.** New optional inputs, passed to
   `GET /emails` as is: `tag` (`name` or `name:value`), `domainId`, `since` and `until`
