@@ -373,7 +373,7 @@ export const TOOLS: readonly ToolDefinition[] = [
   {
     name: 'list_emails',
     title: 'List emails',
-    description: `List recent emails, newest first, with optional filters. ${READ_ACCESS}`,
+    description: `List recent emails, newest first, with optional filters that combine. To page, pass the last email's ID as before with the same filters. ${READ_ACCESS}`,
     inputSchema: z
       .object({
         limit: z.number().int().min(1).max(100).optional().describe('1 to 100, default 20'),
@@ -387,6 +387,36 @@ export const TOOLS: readonly ToolDefinition[] = [
           .max(90)
           .optional()
           .describe('Only emails from the last N days'),
+        apiKeyId: z.string().optional().describe('Only emails sent with this API key ID'),
+        tag: z
+          .string()
+          .min(1)
+          .max(256)
+          .optional()
+          .describe(
+            'Only emails with this tag: "name" matches any value, "name:value" an exact value (only the first colon splits)',
+          ),
+        domainId: z
+          .string()
+          .max(100)
+          .optional()
+          .describe('Only emails sent from this domain ID, e.g. dom_5bvatg1v837anztd'),
+        since: z
+          .string()
+          .optional()
+          .describe(
+            'Only emails created at or after this time (inclusive): YYYY-MM-DD (midnight UTC), or an ISO 8601 time with Z or an offset, e.g. 2026-12-01T09:30:00+05:30. A time without a zone is refused.',
+          ),
+        until: z
+          .string()
+          .optional()
+          .describe(
+            'Only emails created before this time (exclusive), in the same formats as since',
+          ),
+        traffic: z
+          .enum(['marketing', 'transactional'])
+          .optional()
+          .describe('Only marketing or only transactional emails'),
       })
       .strict(),
     annotations: { readOnlyHint: true, openWorldHint: true },
