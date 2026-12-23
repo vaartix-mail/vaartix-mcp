@@ -413,10 +413,6 @@ export const TOOLS: readonly ToolDefinition[] = [
           .describe(
             'Only emails created before this time (exclusive), in the same formats as since',
           ),
-        traffic: z
-          .enum(['marketing', 'transactional'])
-          .optional()
-          .describe('Only marketing or only transactional emails'),
       })
       .strict(),
     annotations: { readOnlyHint: true, openWorldHint: true },

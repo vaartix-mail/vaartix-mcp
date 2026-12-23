@@ -226,7 +226,7 @@ describe('vaartix-mcp', () => {
     ]);
   });
 
-  it('filters the email list by tag, domain, date range and traffic', async () => {
+  it('filters the email list by tag, domain and date range', async () => {
     const { fetch, calls } = fakeFetch(200, { data: [], hasMore: false });
     const client = await connect(fetch);
     await client.callTool({
@@ -238,14 +238,11 @@ describe('vaartix-mcp', () => {
         domainId: 'dom_5bvatg1v837anztd',
         since: '2026-12-01',
         until: '2026-12-08T00:00:00+05:30',
-        traffic: 'marketing',
       },
     });
-    await client.callTool({ name: 'list_emails', arguments: { traffic: 'transactional' } });
-    const bad = await client.callTool({ name: 'list_emails', arguments: { traffic: 'promo' } });
-    expect(bad.isError).toBe(true);
+    await client.callTool({ name: 'list_emails', arguments: { tag: 'welcome' } });
     expect(calls).toHaveLength(2);
-    const [all, traffic] = calls.map((c) => c.url);
+    const [all, tagOnly] = calls.map((c) => c.url);
     expect(all?.pathname).toBe('/emails');
     expect(Object.fromEntries(all?.searchParams ?? [])).toEqual({
       before: 'em_abc123',
@@ -254,11 +251,10 @@ describe('vaartix-mcp', () => {
       domainId: 'dom_5bvatg1v837anztd',
       since: '2026-12-01',
       until: '2026-12-08T00:00:00+05:30',
-      traffic: 'marketing',
     });
     expect(all?.search).toContain('tag=plan%3Apro+tier');
     expect(all?.search).toContain('until=2026-12-08T00%3A00%3A00%2B05%3A30');
-    expect(traffic?.search).toBe('?traffic=transactional');
+    expect(tagOnly?.search).toBe('?tag=welcome');
   });
 
   it('rejects invalid email IDs before calling the API', async () => {

@@ -13,7 +13,7 @@ work on the user's Vaartix account:
 | `send_email` | Send one email, now or at a scheduled time |
 | `send_batch` | Send up to 20 emails in one call |
 | `cancel_email` | Cancel an email that's still scheduled |
-| `list_emails` | Find recent emails by status, text, days, tag, domain, date range or traffic |
+| `list_emails` | Find recent emails by status, text, days, tag, domain or date range |
 | `get_email` | Read one email's status and its event timeline |
 | `list_domains`, `get_domain` | Check sending domains and the DNS records they need |
 
