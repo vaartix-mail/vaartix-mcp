@@ -1,7 +1,11 @@
 # Changelog
 
-## Unreleased
+## 0.4.0
 
+- **`list_emails` filters by tag, domain and date range.** New optional inputs, passed to
+  `GET /emails` as is: `tag` (`name` or `name:value`), `domainId`, `since` and `until`
+  (`YYYY-MM-DD`, or an ISO 8601 time with `Z` or an offset; `since` inclusive, `until`
+  exclusive). Also `apiKeyId`, which the API already took. Filters combine, and paging with `before` keeps them.
 - **Plugins for Claude, VS Code, GitHub Copilot and OpenAI Codex.** `.claude-plugin/plugin.json`
   (with `.claude-plugin/marketplace.json`, so Claude Code can install it from this repository) and
   `.mcp.json`; and an Agent Plugins 1.0 manifest, root `plugin.json` with `mcp.json`. Every

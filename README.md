@@ -9,6 +9,7 @@ Let Claude, Cursor and other AI tools send and look up transactional email throu
 "Send the login code 482913 to priya@example.com from noreply@notify.acme.in"
 "Did the order confirmation to ravi@example.com get delivered?"
 "Show me emails that bounced in the last 7 days"
+"List emails tagged campaign:diwali sent since 2026-11-01"
 ```
 
 ## Tools
@@ -18,7 +19,7 @@ Let Claude, Cursor and other AI tools send and look up transactional email throu
 | `send_email` | Send one email (HTML and/or text, cc, bcc, reply-to, tags, scheduled sending, idempotency key) | Send-only or full access |
 | `send_batch` | Send up to 20 emails in one call | Send-only or full access |
 | `get_email` | One email's details and event timeline; the body only with `includeContent` | Full access |
-| `list_emails` | Recent emails, filtered by status, search text or days | Full access |
+| `list_emails` | Recent emails, filtered by status, search text, days, API key, tag, domain, or date range (`since`, `until`) | Full access |
 | `cancel_email` | Cancel a scheduled email | Full access |
 | `list_domains` | Your sending domains, with verification status and DNS records | Full access |
 | `get_domain` | One domain: whether it's verified and the DNS records it needs | Full access |

@@ -1,7 +1,7 @@
 {
   "name": "vaartix",
   "displayName": "Vaartix",
-  "version": "0.3.2",
+  "version": "0.4.0",
   "description": "Send transactional email from India and check delivery, emails and domains in Vaartix.",
   "author": {
     "name": "SNAP Technologies",
